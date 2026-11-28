@@ -1,0 +1,16 @@
+{
+  "type": "Feature",
+  "geometry": { "type": "Point", "coordinates": [-90.1994, 38.627] },
+  "properties": {
+    "gridId": "LSX",
+    "gridX": 90,
+    "gridY": 74,
+    "forecast": "https://api.weather.gov/gridpoints/LSX/90,74/forecast",
+    "forecastHourly": "https://api.weather.gov/gridpoints/LSX/90,74/forecast/hourly",
+    "observationStations": "https://api.weather.gov/gridpoints/LSX/90,74/stations",
+    "forecastZone": "https://api.weather.gov/zones/forecast/MOZ064",
+    "county": "https://api.weather.gov/zones/county/MOC510",
+    "timeZone": "America/Chicago",
+    "relativeLocation": { "type": "Feature", "properties": { "city": "St. Louis", "state": "MO" } }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "Feature",
+  "geometry": { "type": "Point", "coordinates": [-90.37, 38.75] },
+  "properties": {
+    "@id": "https://api.weather.gov/stations/KSTL",
+    "elevation": { "unitCode": "wmoUnit:m", "value": 161.0448 },
+    "stationIdentifier": "KSTL",
+    "name": "St. Louis, Lambert-St. Louis International Airport",
+    "timeZone": "America/Chicago",
+    "forecast": "https://api.weather.gov/zones/forecast/MOZ063",
+    "county": "https://api.weather.gov/zones/county/MOC189"
+  }
+}

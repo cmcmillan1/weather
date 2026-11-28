@@ -1,0 +1,5 @@
+/weatherparser
+/bin/
+*.test
+*.out
+.env

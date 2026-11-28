@@ -1,0 +1,21 @@
+services:
+  mongo:
+    image: mongo:8
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+
+  weatherparser:
+    build: .
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    environment:
+      MONGO_URI: mongodb://mongo:27017
+      MONGO_DB: weather
+      NWS_USER_AGENT: ${NWS_USER_AGENT:?set NWS_USER_AGENT, e.g. "weatherparser (you@example.com)"}
+
+volumes:
+  mongo-data:
